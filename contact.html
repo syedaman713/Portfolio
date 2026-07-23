@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — Your Name</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    form{max-width:640px;background:rgba(255,255,255,0.02);padding:18px;border-radius:10px}
+    label{display:block;margin-top:8px}
+    input,textarea{width:100%;padding:8px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+    button{margin-top:10px;background:var(--accent);color:white;padding:10px 14px;border-radius:8px;border:none;font-weight:700}
+  </style>
+</head>
+<body>
+  <div class="site" style="max-width:900px;margin:36px auto;padding:24px">
+    <nav style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px">
+      <div style="font-weight:700">Your Name</div>
+      <div><a href="index.html">Home</a> · <a href="resume.html">Resume</a> · <a href="projects.html">Projects</a> · <a href="skills.html">Skills</a></div>
+    </nav>
+
+    <h1>Contact</h1>
+    <p style="opacity:0.9">Use the form below or email: <strong>you@example.com</strong></p>
+
+    <!-- To use Formspree, sign up at https://formspree.io/ and replace the action URL below with your form's endpoint -->
+    <form action="https://formspree.io/f/your-form-id" method="POST">
+      <label for="name">Name</label>
+      <input id="name" name="name" required />
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required />
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="6" required></textarea>
+
+      <button type="submit">Send</button>
+    </form>
+
+    <p style="margin-top:18px;opacity:0.9">Or reach me on GitHub / LinkedIn</p>
+
+  <footer style="margin-top:36px;opacity:0.8">© Your Name</footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

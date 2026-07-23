@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Name — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Minimal inline styles so the scaffold looks presentable immediately */
+    :root{ --accent:#ff3366; --bg:#0f1724; --card:#0b1220; --text:#e6eef8; }
+    html,body{height:100%;margin:0;font-family:Inter,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:linear-gradient(180deg,#071023 0%, #081826 100%);color:var(--text);}
+    .site{max-width:1000px;margin:36px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between}
+    .brand{font-weight:700;font-size:1.25rem}
+    nav a{color:var(--text);text-decoration:none;margin-left:18px;font-weight:600}
+    .hero{margin-top:36px;background:rgba(255,255,255,0.02);padding:28px;border-radius:12px}
+    .cta{display:inline-block;margin-top:12px;background:var(--accent);color:white;padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:700}
+    footer{opacity:0.7;margin-top:48px;font-size:0.9rem}
+  </style>
+</head>
+<body>
+  <div class="site">
+    <header>
+      <div class="brand">Your Name</div>
+      <nav>
+        <a href="resume.html">Resume</a>
+        <a href="projects.html">Projects</a>
+        <a href="skills.html">Skills</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1 style="margin:0">Hi — I'm Your Name</h1>
+        <p style="margin:8px 0 0 0;opacity:0.9">A short one-line title about what you do. Example: Front-end developer building modern, accessible websites.</p>
+        <a class="cta" href="resume.html">View Resume</a>
+      </section>
+
+      <section style="margin-top:24px">
+        <h2 style="margin-bottom:8px">Featured Projects</h2>
+        <p style="margin-top:0;opacity:0.9">A few highlights — full list on the Projects page.</p>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:12px">
+          <article style="background:rgba(255,255,255,0.03);padding:16px;border-radius:10px">
+            <h3 style="margin:0 0 8px 0">Project One</h3>
+            <p style="margin:0 0 8px 0;opacity:0.9">Short description of the project. Replace with your own.</p>
+            <a href="projects.html" style="color:var(--accent);font-weight:700;text-decoration:none">See more →</a>
+          </article>
+          <article style="background:rgba(255,255,255,0.03);padding:16px;border-radius:10px">
+            <h3 style="margin:0 0 8px 0">Project Two</h3>
+            <p style="margin:0 0 8px 0;opacity:0.9">Short description of the project. Replace with your own.</p>
+            <a href="projects.html" style="color:var(--accent);font-weight:700;text-decoration:none">See more →</a>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <p>Built with a simple static scaffold — deploy to GitHub Pages by pushing this repo. <a href="contact.html" style="color:var(--accent)">Contact</a> to get in touch.</p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
